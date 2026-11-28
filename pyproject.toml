@@ -1,0 +1,17 @@
+[project]
+name = "a2-messy-text-to-json"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ahmadhasani", email = "ahmad-hasani@hotmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+a2-messy-text-to-json = "a2_messy_text_to_json:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
